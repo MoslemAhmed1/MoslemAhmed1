@@ -1,3 +1,5 @@
+<p align="center">Credits to: <a href="https://github.com/The-Naggar">@The-Naggar</a></p>
+
 <p align="center">
   <a href="https://moslemahmed1.github.io/moslem_portfolio/"><img src="assets/hero.svg" width="100%" alt="Cairo at night in pixel art, with Moslem Ahmed, software and hardware engineer, waving from a rooftop"></a>
 </p>
