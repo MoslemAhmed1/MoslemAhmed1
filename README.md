@@ -21,11 +21,11 @@ Hi, I'm Moslem, a Computer Engineering student at **Cairo University**. I like b
 | Project | Built with | What it does |
 | --- | --- | --- |
 | [**OS Scheduler**](https://github.com/MoslemAhmed1/OS-Scheduler) | `C` `Linux` `IPC` | Schedules processes with HPF, Round Robin and dual-CPU FCFS with work-stealing, plus demand paging |
-| [**UniConnect**](https://github.com/Marwan878/UniConnectFrontEnd) | `React` `Express` `PostgreSQL` | Academic platform with classrooms, chat and assignments. [Live demo](https://uni-connect-front-end.vercel.app) |
+| [**UniConnect**](https://github.com/MoslemAhmed1/UniConnectFrontEnd) | `React` `Express` `PostgreSQL` | Academic platform with classrooms, chat and assignments. |
 | [**Zeto**](https://github.com/MoslemAhmed1/ZETO) | `Python` `ML` | Classifies exoplanet candidates. Built in 24 hours at NASA Space Apps |
 | [**Pathfinding Visualizer**](https://github.com/MoslemAhmed1/PathFindingVisualizer) | `C++` `Raylib` | Shows BFS, Dijkstra, A* and Greedy BFS solving generated mazes step by step |
 | [**Order System**](https://github.com/MoslemAhmed1/OrderSystem) | `ASP.NET Core` `Redis` | Order management API with CQRS, Clean Architecture and JWT |
-| [**Intrusion Detection**](https://github.com/MoslemAhmed1/KDDIntrusionDetection) | `Python` `Scikit-learn` | Spots network attacks in NSL-KDD with 99.91% multiclass accuracy |
+| [**Intrusion Detection**](https://github.com/MoslemAhmed1/KDDIntrusionDetection) | `Python` `Scikit-learn` | Classifies network attacks in NSL-KDD, comparing Random Forest, KNN and Gradient Boosting |
 
 ## Hardware
 
@@ -33,7 +33,7 @@ Hi, I'm Moslem, a Computer Engineering student at **Cairo University**. I like b
 
 | Project | Built with | What it does |
 | --- | --- | --- |
-| **Convolution Accelerator** | `Verilog` `sky130` | 8×8 systolic array taken from Verilog to GDS. The final layout passes DRC and LVS |
+| [**Convolution Accelerator**](https://moslemahmed1.github.io/conv-accel-explorer/) | `Verilog` `sky130` | 8×8 systolic array taken from Verilog to GDS. The final layout passes DRC and LVS |
 | [**Pipelined Processor**](https://github.com/MoslemAhmed1/VonNeumann-Five-Stage-Pipelined-Processor) | `VHDL` | Five stages, 26 instructions, forwarding, interrupts and its own assembler |
 | [**GameBoy Console**](https://github.com/MoslemAhmed1/GameBoi) | `ARM Assembly` `STM32` | Handheld with four games, written entirely in Assembly |
 | [**Lane Follower**](https://github.com/MoslemAhmed1/CUERT-Lane-Follower) | `Embedded C` `STM32` | Vehicle that keeps to its lane using infrared sensors |
